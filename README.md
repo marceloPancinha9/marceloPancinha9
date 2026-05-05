@@ -56,7 +56,3 @@ I write about Cloud Architecture and AI on Medium and Dev.to. Check out my lates
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=marceloPancinha9&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Marcelo's GitHub Stats" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marceloPancinha9&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-</p>
